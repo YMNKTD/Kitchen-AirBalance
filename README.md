@@ -1,13 +1,13 @@
-# Kitchen-AirBalance
+# Kitchen AirBalance
 
-**Kitchen AirBalance** is a smart indoor air quality monitoring system designed for people living in studio apartments, where cooking, studying, and sleeping often take place in the same space.
+**Kitchen AirBalance** is a smart indoor air quality monitoring and ventilation decision-support system designed for people living in studio apartments, where cooking, studying, and sleeping often take place in the same space.
 
-The project was inspired by my personal experience of living in a studio in London. Cooking can introduce unwanted odours, airborne particles, and excess heat, affecting the environment where I work and rest. Opening a window helps improve ventilation, but during winter, it can also cause uncomfortable temperature drops and unnecessary heat loss.
+The project was inspired by my personal experience of living in a studio in London. Cooking generates unwanted odours, airborne particles, and excess heat, affecting the environment where I work and rest. While opening a window improves ventilation, it can also cause uncomfortable temperature drops and unnecessary heat loss, particularly during winter.
 
-AirBalance aims to address this challenge through real-time environmental monitoring. Built around an Arduino MKR WiFi 1010, the system integrates multiple sensors to measure carbon dioxide (CO₂), particulate matter (PM2.5), temperature, and relative humidity. These measurements help users understand changes in indoor air quality and make more informed ventilation decisions.
+Built around an **Arduino MKR WiFi 1010**, the system integrates three environmental sensors. The **PMS5003** measures PM1.0, PM2.5, and PM10 concentrations (µg/m³) to monitor airborne particulate pollution. The **SHT41** measures temperature (°C) and relative humidity (%RH) to assess indoor thermal conditions. The **SGP41** provides VOC and NOx indices (1–500) through an adaptive algorithm, indicating changes in gaseous pollution relative to learned environmental baselines.
 
-An interactive interface combining a display, LED ring, and rotary encoder provides intuitive feedback, allowing users to explore environmental readings and identify when ventilation may be beneficial.
+The system also incorporates an **OLED display**, an **RGB NeoPixel LED ring**, and a **rotary encoder with a push button**. The display presents real-time environmental readings and ventilation recommendations, while the LED ring provides intuitive, colour-coded visual feedback. The rotary encoder enables users to navigate the interface and interact with the system.
 
-Rather than simply encouraging users to open their windows, AirBalance explores **how to balance fresh air, thermal comfort, and energy efficiency**.
+By combining environmental monitoring, data analysis, and interactive feedback, Kitchen AirBalance helps users determine **when to open windows, how long to continue ventilating, and when to close windows to minimise unnecessary heat loss**.
 
-Although inspired by winter conditions, the system is designed to support healthier and more comfortable studio living throughout the year.
+Rather than simply monitoring air quality, Kitchen AirBalance aims to balance **indoor air quality, thermal comfort, and energy efficiency**. Although inspired by winter conditions, the system is designed to support healthier and more comfortable studio living throughout the year.
