@@ -4,7 +4,7 @@
 
 The project was inspired by my personal experience of living in a studio in London. Cooking generates unwanted odours, airborne particles, and excess heat, affecting the environment where I work and rest. While opening a window improves ventilation, it can also cause uncomfortable temperature drops and unnecessary heat loss, particularly during winter.
 
-Built around an **Arduino MKR WiFi 1010**, the system integrates three environmental sensors. The **PMS5003** measures PM1.0, PM2.5, and PM10 concentrations (µg/m³) to monitor airborne particulate pollution. The **SHT41** measures temperature (°C) and relative humidity (%RH) to assess indoor thermal conditions. The **SGP41** provides VOC and NOx indices (1–500) through an adaptive algorithm, indicating changes in gaseous pollution relative to learned environmental baselines.
+Built around an **Arduino MKR WiFi 1010**, the system integrates three environmental sensors. The **PMS5003** measures PM1.0, PM2.5, and PM10 concentrations (µg/m³) to monitor airborne particulate pollution. The **SHT41** measures temperature (°C) and relative humidity (%RH) to assess indoor thermal conditions. The **SGP41** provides the VOC index (1–500) through an adaptive algorithm, indicating changes in gaseous pollution relative to learned environmental baselines.
 
 The system also incorporates an **OLED display**, an **RGB NeoPixel LED ring**, and a **rotary encoder with a push button**. The display presents real-time environmental readings and ventilation recommendations, while the LED ring provides intuitive, colour-coded visual feedback. The rotary encoder enables users to navigate the interface and interact with the system.
 
