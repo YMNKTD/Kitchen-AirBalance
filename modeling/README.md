@@ -50,12 +50,19 @@ Whole H2D plate layout: X 53–297 × Y 47–273 mm, 10 mm between parts.
 
 ## Laser-cut acrylic parts
 
-Both parts are cut from 5 mm acrylic. The cut files use the nominal sizes with no kerf compensation.
+Both acrylic parts are laser-cut. The rectangular screen window is made from 5 mm clear acrylic, and the LED ring diffuser is made from 3 mm translucent acrylic. The parts are designed to fit directly into their matching openings.
 
-| Part | Size (mm) | Thickness (mm) | Related component |
+| Part | Size (mm) | Material | Related component |
 | --- | --- | --- | --- |
-| Ring | Ø70 OD / Ø50 ID | 5 | NeoPixel ring (Ø66.2 / Ø52.33): the acrylic overlaps the LED band by 1.9 on the outside and 1.2 on the inside |
-| Rectangle | 26 × 19 | 5 | Window panel; its fit to the enclosure opening is set in the SolidWorks model |
+| LED ring diffuser | Ø70 OD / Ø50 ID | 3 mm translucent acrylic | NeoPixel ring (Ø66.2 / Ø52.33) |
+| Screen window | 26 × 19 | 5 mm clear acrylic | OLED display |
+
+### Assembly and fit
+
+- Insert the rectangular clear acrylic panel into the opening on the screen side.
+- Place the circular translucent acrylic ring in the opening above the NeoPixel LED ring.
+- The acrylic parts are designed for a close, snug fit. If the laser-cut openings and 3D-printed enclosure are made to accurate dimensions, both parts can be fitted directly without glue.
+- Check the fit before final assembly. If manufacturing tolerances make a part too tight, lightly sand the edge or adjust the opening; glue is not required for a correctly fitting part.
 
 ## Tolerances and clearances
 
