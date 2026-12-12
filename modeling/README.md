@@ -99,12 +99,3 @@ Printed line-to-line, the cover will likely bind or not slide in. A 0.20–0.25 
 
 - Fit clearance 0.20 mm has not yet been confirmed by a test print.
 - Push-button thread diameter (12.0 assumed) and encoder PCB hole positions are still estimates.
-
-## Printing and assembly notes
-
-Download the [H2D print-plate STL](./KAB%20Final%20-%20H2D%20Print%20Plate.stl) (or [download the raw STL file](https://raw.githubusercontent.com/YMNKTD/Kitchen-AirBalance/main/modeling/KAB%20Final%20-%20H2D%20Print%20Plate.stl)). It contains the four enclosure parts arranged for printing on one plate.
-
-- Print in PLA with a 0.4 mm nozzle and 0.2 mm layer height. Keep the model at 100% scale; the plate layout is designed for the Bambu Lab H2D.
-- Allow for typical FDM variation of around ±0.1–0.2 mm in X/Y. Holes and slots may print undersize, and first-layer spreading can affect close-fitting features. The clearances in this document are design allowances; they have not yet been validated with a test print. Check the fit before assembling, and adjust the slicer or model if needed.
-- The cover and body slot are nominally line-to-line. As noted above, this fit may bind after printing; a 0.20–0.25 mm clearance on each side may be needed.
-- After a dry fit, hot-melt glue can be used to secure structural or load-bearing parts. Keep glue away from sensor openings, electrical contacts, wires, the sliding cover, and moving controls.
