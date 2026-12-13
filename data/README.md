@@ -22,6 +22,10 @@ The final algorithm combines **PM2.5 concentration, VOC Index and temperature** 
 
 ## 2. Experimental Results
 
+The numerical data used to generate Figures 1–3 are available in CSV format to support independent analysis and reproducibility. Measurements were transcribed from the original Serial Monitor screenshots. Missing values indicate parameters that were not recorded during the corresponding experiment.
+
+**[Download experimental dataset (CSV)](./figure-data.csv)**
+
 ### 2.1 Normal Indoor Conditions
 
 Reference measurements were collected in my studio apartment under normal indoor conditions to establish a baseline for comparison with other experimental scenarios.
