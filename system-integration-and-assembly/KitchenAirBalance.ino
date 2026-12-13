@@ -7,7 +7,8 @@
 // The PMIC status confirms boost mode only. It cannot measure the header voltage.
 // PMS5003: Pimoroni breakout RX silk mark -> MKR D13 / Serial1 RX.
 // I2C: SHT4x, SGP41 and OLED share SDA D11 and SCL D12.
-// Encoder: CLK D2, DT D3. RGBW ring: DIN D6 via 330 ohms.
+// Encoder: CLK D2, DT D3.
+// RGBW ring: DIN connected to D6 via two 220 Ω resistors in series (440 Ω total).
 
 #include <Wire.h>
 #include <Adafruit_SHT4x.h>
