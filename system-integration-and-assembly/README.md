@@ -36,23 +36,14 @@ Detailed pin assignments, component connections and power supply verification ar
 
 The electronic components were integrated into a custom 3D-printed PLA enclosure with laser-cut acrylic inserts.
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="./internal_circuit_routing.jpg" width="300" alt="Internal circuit routing">
-    </td>
-    <td align="center" width="50%">
-      <img src="./product_appearance.jpg" width="300" alt="Assembled Kitchen AirBalance">
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><em>(a) Internal component arrangement</em></td>
-    <td align="center"><em>(b) Assembled prototype</em></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./internal_circuit_routing.jpg" height="300" alt="Internal circuit routing">
+  &nbsp;&nbsp;
+  <img src="./product_appearance.jpg" height="300" alt="Assembled Kitchen AirBalance">
+</p>
 
 <p align="center">
-  <em>Figure 3. Internal circuit integration and final product appearance.</em>
+  <em>Figure 3. Internal component arrangement (left) and assembled prototype (right).</em>
 </p>
 
 ### 2.1 Assembly Procedure
@@ -105,7 +96,23 @@ The recovery indicator is activated after an air quality alert is acknowledged. 
 
 The thresholds are prototype-specific design parameters informed by experimental observations and require further validation.
 
-### 3.2 User Interaction
+### 3.2 Software Flowchart
+
+The following flowchart illustrates the core decision-making process of Kitchen AirBalance, including environmental monitoring, ventilation alerts, air quality recovery and thermal comfort reminders.
+
+<p align="center">
+  <img src="./software-flowchart.svg" width="700" alt="Kitchen AirBalance software flowchart">
+</p>
+
+<p align="center">
+  <em>Figure 4. Core software logic and ventilation decision-making process.</em>
+</p>
+
+The system continuously evaluates environmental conditions. An air quality alert is triggered when either PM2.5 or the VOC Index exceeds its activation threshold. Recovery requires both indicators to fall below their respective recovery thresholds.
+
+Temperature is evaluated independently to provide thermal comfort reminders. The software prioritises active air quality warnings, followed by recovery confirmation, recovery progress, temperature reminders and user settings.
+
+### 3.3 User Interaction
 
 The OLED automatically cycles through three information pages.
 
@@ -125,7 +132,7 @@ The rotary encoder allows users to personalise their thermal comfort preferences
 | Leave the knob idle for 3 seconds | Confirm settings and return to monitoring |
 | Rotate the knob during an alert | Acknowledge or dismiss the notification |
 
-### 3.3 Power Management
+### 3.4 Power Management
 
 The embedded software automatically detects external power and requests onboard voltage boosting during battery operation.
 
