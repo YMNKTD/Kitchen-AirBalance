@@ -2,7 +2,7 @@
 // Board: Arduino MKR WiFi 1010. Serial Monitor: 115200 baud.
 // PMS5003: Pimoroni breakout RX silk mark -> MKR D13 / Serial1 RX.
 // I2C: SHT41, SGP41 and OLED share SDA D11 and SCL D12.
-// Encoder: CLK D2, DT D3.
+// Encoder: CLK D2, DT D3, SW D4.
 // RGBW ring: DIN connected to D6 via two 220 Ω resistors in series (440 Ω total).
 
 #include <Wire.h>
