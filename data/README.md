@@ -42,7 +42,7 @@ The measurements remained relatively stable throughout the observation period, a
 
 A small amount of liquid spray was introduced into the surrounding air to investigate the responsiveness of the PMS5003 to airborne aerosols.
 
-![PM2.5 response to aerosol spray](./figure-1-perfume.png)
+![PM2.5 response to aerosol spray](./figure-1-aerosol-spray.png)
 
 *Figure 1. PM2.5 concentration during the aerosol spray test.*
 
