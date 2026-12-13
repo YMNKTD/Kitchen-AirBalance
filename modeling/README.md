@@ -27,19 +27,19 @@ Physical measurements take priority over datasheet dimensions where differences 
 
 Overall dimensions exclude cables and wires unless otherwise stated.
 
-| ID | Component | Overall Size (mm) | Key Details | Source |
-|---|---|---|---|---|
-| C01 | **Arduino MKR WiFi 1010 on breadboard** | 90.69 × 56.73 × 20.83 | Breadboard 82.94 × 56.73 × 9.49. Arduino extends 7.75 beyond the breadboard at the USB end, including a 1.4 USB connector protrusion. Header pins positioned in columns c and i. | M |
-| C02 | **Plantower PMS5003** | 50.15 × 21.16 × 38.17 | Four M2 mounting holes with a pitch of 45 × 33. Eight-pin connector and a 10 mm outlet clearance zone. | M, O/TBD |
-| C03 | **Pimoroni PMS5003 breakout** | PCB 17.81 × 18.06, 13.1 high with connector | Connector height 3.0. Ribbon cable modelled with a length of 100. | M, CAL, cable P/TBD |
-| C04 | **Adafruit SHT41** | PCB 24.95 × 17.52, 4.55 above PCB | Two STEMMA QT connectors. Measured height of 4.55 used instead of the datasheet value of 4.8. | M |
-| C05 | **GY-SGP41** | PCB 13.26 × 10.41 | Four pins and a Ø3.2 mounting hole at (9.9, 3.3). | M, hole P/TBD |
-| C06 | **0.96-inch OLED SSD1306** | PCB 27.37 × 24.87 | Glass, display area and FPC tail modelled. Four slotted mounting holes. Header spacer 1.61 (CAL) and 2.5 (measured on loose header). | M, CAL, holes P/TBD |
-| C07 | **24-pixel RGBW NeoPixel ring** | Ø66.2 OD / Ø52.33 ID × 3.25 | Additional 2 mm rear clearance for solder joints and wiring. | M |
-| C08 | **Rotary encoder with knob (KY-040)** | 32.2 × 19.2 × 29.36 | PCB 26 × 19. M7 thread with a length of 7, shaft length 20, knob Ø15 × 16.5, push travel 1.5 and PCB holes Ø3. | O, height M, holes P/TBD |
-| C09 | **Round push-button power switch** | Head Ø17.59 × 8.7, total length 23.60 | Hex nut 14.01 across flats × 2.00. Thread modelled as M12 × 1. | M, thread P/TBD |
-| C10 | **3.7 V 1200 mAh LiPo battery** | 61.95 × 34.69 × 4.71 | JST-PH lead with a PHR-2 connector measuring 6.85 × 5.80 × 4.50. | M, connector orientation TBD |
-| C11 | **Dupont jumper wires and headers** | Header spacer 2.5 high | Dupont housing approximately 14 × 2.54. An 8 mm bend radius was allowed at cable exits. | M, others P |
+| Component | Overall Size (mm) | Key Details | Source |
+|---|---|---|---|
+| **Arduino MKR WiFi 1010 on breadboard** | 90.69 × 56.73 × 20.83 | Breadboard 82.94 × 56.73 × 9.49. Arduino extends 7.75 beyond the breadboard at the USB end, including a 1.4 USB connector protrusion. Header pins positioned in columns c and i. | M |
+| **Plantower PMS5003** | 50.15 × 21.16 × 38.17 | Four M2 mounting holes with a pitch of 45 × 33. Eight-pin connector and a 10 mm outlet clearance zone. | M, O/TBD |
+| **Pimoroni PMS5003 breakout** | PCB 17.81 × 18.06, 13.1 high with connector | Connector height 3.0. Ribbon cable modelled with a length of 100. | M, CAL, cable P/TBD |
+| **Adafruit SHT41** | PCB 24.95 × 17.52, 4.55 above PCB | Two STEMMA QT connectors. Measured height of 4.55 used instead of the datasheet value of 4.8. | M |
+| **GY-SGP41** | PCB 13.26 × 10.41 | Four pins and a Ø3.2 mounting hole at (9.9, 3.3). | M, hole P/TBD |
+| **0.96-inch OLED SSD1306** | PCB 27.37 × 24.87 | Glass, display area and FPC tail modelled. Four slotted mounting holes. Header spacer 1.61 (CAL) and 2.5 (measured on loose header). | M, CAL, holes P/TBD |
+| **24-pixel RGBW NeoPixel ring** | Ø66.2 OD / Ø52.33 ID × 3.25 | Additional 2 mm rear clearance for solder joints and wiring. | M |
+| **Rotary encoder with knob (KY-040)** | 32.2 × 19.2 × 29.36 | PCB 26 × 19. M7 thread with a length of 7, shaft length 20, knob Ø15 × 16.5, push travel 1.5 and PCB holes Ø3. | O, height M, holes P/TBD |
+| **Round push-button power switch** | Head Ø17.59 × 8.7, total length 23.60 | Hex nut 14.01 across flats × 2.00. Thread modelled as M12 × 1. | M, thread P/TBD |
+| **3.7 V 1200 mAh LiPo battery** | 61.95 × 34.69 × 4.71 | JST-PH lead with a PHR-2 connector measuring 6.85 × 5.80 × 4.50. | M, connector orientation TBD |
+| **Dupont jumper wires and headers** | Header spacer 2.5 high | Dupont housing approximately 14 × 2.54. An 8 mm bend radius was allowed at cable exits. | M, others P |
 
 ## 3. 3D-Printed Enclosure
 
