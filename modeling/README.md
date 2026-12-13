@@ -53,7 +53,7 @@ The dimensions below represent the bounding boxes measured from the final STL fi
 |---|---|---:|---|---|
 | **Body** | 120 × 170 × 105 | 372.8 | 5 mm side walls. The footprint tapers from 120 at the front to approximately 60 at the back. A 3 mm deep slot with a 2 mm retaining lip accommodates the sliding cover. | Open side up with tree supports |
 | **Cover** | 114 × 167 × 5 | 72.1 | Two-step edge with a 2.5 mm lower step and a 2.5 mm upper step. The upper section is 3 mm narrower on each side. | Flat |
-| **Knob cover** | 37.54 × 45.97 × 3 | 2.5 | Central opening approximately 21.7 × 27.6. | Flat |
+| **Knob cover** | 37.54 × 45.94 × 3 | 2.5 | Central opening approximately 21.7 × 27.6. | Flat |
 | **Screen cover** | 45.60 × 24.52 × 3 | 2.6 | Flat retaining plate for the OLED assembly. | Flat |
 
 ### 3.2 Printing Configuration
