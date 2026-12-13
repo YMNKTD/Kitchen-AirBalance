@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1050" viewBox="0 0 960 1050"><title>Kitchen AirBalance — monitoring and LED feedback</title><rect width="960" height="1050" rx="20" fill="#fff"/>
+<text x="480" y="47" font-family="Arial, sans-serif" text-anchor="middle" fill="#500778" font-size="33" font-weight="700">Kitchen AirBalance</text>
+<text x="480" y="80" font-family="Arial, sans-serif" text-anchor="middle" fill="#735c86" font-size="22" font-weight="400">Monitoring and LED feedback</text>
+<rect x="50.0" y="109.0" width="436" height="62" rx="15" stroke="#500778" stroke-width="2" fill="#500778"/>
+<text x="268" y="148" font-family="Arial, sans-serif" text-anchor="middle" fill="white" font-size="23" font-weight="600">Initialise hardware and power</text>
+<path d="M268 171 L268 204" stroke="#806994" stroke-width="2.5"/><path d="M268 204l6 -11l-12 0Z" fill="#806994"/>
+<rect x="50.0" y="204.0" width="436" height="82" rx="15" stroke="#8254a2" stroke-width="2" fill="#f1eafa"/>
+<text x="268" y="239" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="22" font-weight="600">Read PM2.5, VOC Index and</text>
+<text x="268" y="266" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="22" font-weight="600">temperature. Update alert states.</text>
+<text x="719" y="225" font-family="Arial, sans-serif" text-anchor="middle" fill="#500778" font-size="23" font-weight="600">Monitoring cycle</text>
+<text x="719" y="255" font-family="Arial, sans-serif" text-anchor="middle" fill="#584663" font-size="20" font-weight="400">Recheck the conditions below</text>
+<text x="719" y="280" font-family="Arial, sans-serif" text-anchor="middle" fill="#584663" font-size="20" font-weight="400">in order on each cycle.</text>
+<path d="M268 286 L268 320" stroke="#806994" stroke-width="2.5"/><path d="M268 320l6 -11l-12 0Z" fill="#806994"/>
+<path d="M58 373 L268 320 L478 373 L268 426Z" fill="#f8f4fc" stroke="#8254a2" stroke-width="2"/>
+<text x="268" y="368" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="20" font-weight="600">Air alert</text>
+<text x="268" y="391" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="20" font-weight="600">unacknowledged?</text>
+<path d="M478 373 L547 373" stroke="#806994" stroke-width="2.5"/><path d="M547 373l-11 6l0 -12Z" fill="#806994"/>
+<text x="511" y="363" font-family="Arial, sans-serif" text-anchor="middle" fill="#66427c" font-size="18" font-weight="600">Yes</text>
+<rect x="548.0" y="332.0" width="366" height="82" rx="15" stroke="#cd465b" stroke-width="2" fill="#ffe9ed"/>
+<text x="731" y="369" font-family="Arial, sans-serif" text-anchor="middle" fill="#99213c" font-size="23" font-weight="700">OPEN WINDOW</text>
+<text x="731" y="396" font-family="Arial, sans-serif" text-anchor="middle" fill="#99213c" font-size="20" font-weight="400">Full ring flashes red</text>
+<path d="M268 426 L268 444" stroke="#806994" stroke-width="2.5"/><path d="M268 444l6 -11l-12 0Z" fill="#806994"/>
+<text x="305" y="441" font-family="Arial, sans-serif" text-anchor="middle" fill="#66427c" font-size="17" font-weight="600">No</text>
+<path d="M58 497 L268 444 L478 497 L268 550Z" fill="#f8f4fc" stroke="#8254a2" stroke-width="2"/>
+<text x="268" y="492" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="20" font-weight="600">Recovery notice</text>
+<text x="268" y="515" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="20" font-weight="600">pending?</text>
+<path d="M478 497 L547 497" stroke="#806994" stroke-width="2.5"/><path d="M547 497l-11 6l0 -12Z" fill="#806994"/>
+<text x="511" y="487" font-family="Arial, sans-serif" text-anchor="middle" fill="#66427c" font-size="18" font-weight="600">Yes</text>
+<rect x="548.0" y="456.0" width="366" height="82" rx="15" stroke="#339467" stroke-width="2" fill="#e3f6ee"/>
+<text x="731" y="493" font-family="Arial, sans-serif" text-anchor="middle" fill="#14633d" font-size="23" font-weight="700">AIR RECOVERED</text>
+<text x="731" y="520" font-family="Arial, sans-serif" text-anchor="middle" fill="#14633d" font-size="20" font-weight="400">Green ring</text>
+<path d="M268 550 L268 568" stroke="#806994" stroke-width="2.5"/><path d="M268 568l6 -11l-12 0Z" fill="#806994"/>
+<text x="305" y="565" font-family="Arial, sans-serif" text-anchor="middle" fill="#66427c" font-size="17" font-weight="600">No</text>
+<path d="M58 621 L268 568 L478 621 L268 674Z" fill="#f8f4fc" stroke="#8254a2" stroke-width="2"/>
+<text x="268" y="616" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="20" font-weight="600">Air alert still</text>
+<text x="268" y="639" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="20" font-weight="600">active?</text>
+<path d="M478 621 L547 621" stroke="#806994" stroke-width="2.5"/><path d="M547 621l-11 6l0 -12Z" fill="#806994"/>
+<text x="511" y="611" font-family="Arial, sans-serif" text-anchor="middle" fill="#66427c" font-size="18" font-weight="600">Yes</text>
+<rect x="548.0" y="580.0" width="366" height="82" rx="15" stroke="#7952b3" stroke-width="2" fill="#f2ecff"/>
+<text x="731" y="617" font-family="Arial, sans-serif" text-anchor="middle" fill="#503477" font-size="23" font-weight="700">Recovery progress</text>
+<text x="731" y="644" font-family="Arial, sans-serif" text-anchor="middle" fill="#503477" font-size="20" font-weight="400">Teal to purple, or yellow¹</text>
+<path d="M268 674 L268 692" stroke="#806994" stroke-width="2.5"/><path d="M268 692l6 -11l-12 0Z" fill="#806994"/>
+<text x="305" y="689" font-family="Arial, sans-serif" text-anchor="middle" fill="#66427c" font-size="17" font-weight="600">No</text>
+<path d="M58 745 L268 692 L478 745 L268 798Z" fill="#f8f4fc" stroke="#8254a2" stroke-width="2"/>
+<text x="268" y="740" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="20" font-weight="600">Temperature notice</text>
+<text x="268" y="763" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="20" font-weight="600">pending?</text>
+<path d="M478 745 L547 745" stroke="#806994" stroke-width="2.5"/><path d="M547 745l-11 6l0 -12Z" fill="#806994"/>
+<text x="511" y="735" font-family="Arial, sans-serif" text-anchor="middle" fill="#66427c" font-size="18" font-weight="600">Yes</text>
+<rect x="548.0" y="704.0" width="366" height="82" rx="15" stroke="#cb9725" stroke-width="2" fill="#fff5cf"/>
+<text x="731" y="741" font-family="Arial, sans-serif" text-anchor="middle" fill="#755200" font-size="23" font-weight="700">CLOSE WINDOW</text>
+<text x="731" y="768" font-family="Arial, sans-serif" text-anchor="middle" fill="#755200" font-size="20" font-weight="400">Yellow ring</text>
+<path d="M268 798 L268 816" stroke="#806994" stroke-width="2.5"/><path d="M268 816l6 -11l-12 0Z" fill="#806994"/>
+<text x="305" y="813" font-family="Arial, sans-serif" text-anchor="middle" fill="#66427c" font-size="17" font-weight="600">No</text>
+<path d="M58 869 L268 816 L478 869 L268 922Z" fill="#f8f4fc" stroke="#8254a2" stroke-width="2"/>
+<text x="268" y="864" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="20" font-weight="600">Adjusting the</text>
+<text x="268" y="887" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="20" font-weight="600">comfort range?</text>
+<path d="M478 869 L547 869" stroke="#806994" stroke-width="2.5"/><path d="M547 869l-11 6l0 -12Z" fill="#806994"/>
+<text x="511" y="859" font-family="Arial, sans-serif" text-anchor="middle" fill="#66427c" font-size="18" font-weight="600">Yes</text>
+<rect x="548.0" y="828.0" width="366" height="82" rx="15" stroke="#4189ae" stroke-width="2" fill="#e3f6ff"/>
+<text x="731" y="865" font-family="Arial, sans-serif" text-anchor="middle" fill="#195676" font-size="23" font-weight="700">Temperature settings</text>
+<text x="731" y="892" font-family="Arial, sans-serif" text-anchor="middle" fill="#195676" font-size="20" font-weight="400">Light blue ring</text>
+<path d="M268 922 L268 953" stroke="#806994" stroke-width="2.5"/><path d="M268 953l6 -11l-12 0Z" fill="#806994"/>
+<text x="305" y="937" font-family="Arial, sans-serif" text-anchor="middle" fill="#66427c" font-size="17" font-weight="600">No</text>
+<rect x="50.0" y="953.0" width="436" height="58" rx="15" stroke="#abb0be" stroke-width="2" fill="#f2f4f8"/>
+<text x="268" y="989" font-family="Arial, sans-serif" text-anchor="middle" fill="#332143" font-size="21" font-weight="600">Normal monitoring · Ring off</text>
+<text x="731" y="970" font-family="Arial, sans-serif" text-anchor="middle" fill="#584663" font-size="19" font-weight="400">¹ Yellow indicates temperature</text>
+<text x="731" y="995" font-family="Arial, sans-serif" text-anchor="middle" fill="#584663" font-size="19" font-weight="400">outside the configured tolerance.</text>
+</svg>
