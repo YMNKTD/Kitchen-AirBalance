@@ -6,7 +6,7 @@ The project was inspired by my personal experience of living in a studio in Lond
 
 Built around an **Arduino MKR WiFi 1010**, the system integrates three environmental sensors. The **PMS5003** measures PM1.0, PM2.5, and PM10 concentrations (µg/m³) to monitor airborne particulate pollution. The **SHT41** measures temperature (°C) and relative humidity (%RH) to assess indoor thermal conditions. The **SGP41** provides the VOC index (1–500) through an adaptive algorithm, indicating changes in gaseous pollution relative to learned environmental baselines.
 
-The system also incorporates an **OLED display**, an **RGB NeoPixel LED ring**, and a **rotary encoder with a push button**. The display presents real-time environmental readings and ventilation recommendations, while the LED ring provides intuitive, colour-coded visual feedback. The rotary encoder enables users to navigate the interface and interact with the system.
+The system also incorporates an **OLED display**, an **RGBW NeoPixel LED ring**, and a **rotary encoder with a push button**. The display presents real-time environmental readings and ventilation recommendations, while the LED ring provides intuitive, colour-coded visual feedback. The rotary encoder enables users to navigate the interface and interact with the system.
 
 By combining environmental monitoring, data analysis, and interactive feedback, Kitchen AirBalance helps users determine **when to open windows, how long to continue ventilating, and when to close windows to minimise unnecessary heat loss**.
 
