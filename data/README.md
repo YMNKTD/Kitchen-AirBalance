@@ -10,33 +10,51 @@ Seven environmental parameters were evaluated during development. Five were reta
 
 | Parameter | Sensor | OLED Display | Decision Making | Design Rationale |
 |---|---|:---:|:---:|---|
-| PM2.5 | PMS5003 | Yes | Yes | Demonstrated a substantial response to cooking-related particulate emissions. |
-| VOC Index | SGP41 | Yes | Yes | Detected changes in gaseous pollution independently of particulate matter. |
-| Temperature | SHT41 | Yes | Yes | Helps maintain thermal comfort and minimise unnecessary heat loss during ventilation. |
-| PM10 | PMS5003 | Yes | No | Showed similar overall trends to PM2.5 and was retained for supplementary information. |
-| Relative humidity | SHT41 | Yes | No | Provides additional environmental information but showed limited relevance to ventilation decisions under the tested conditions. |
-| PM1.0 | PMS5003 | No | No | Provided overlapping information with other particulate matter measurements. |
-| NOx Index | SGP41 | No | No | Remained at 1 throughout the recorded integrated tests, showing limited variation. |
+| **PM2.5** | PMS5003 | Yes | Yes | Demonstrated a substantial response to cooking-related particulate emissions. |
+| **VOC Index** | SGP41 | Yes | Yes | Detected changes in gaseous pollution independently of particulate matter. |
+| **Temperature** | SHT41 | Yes | Yes | Helps maintain thermal comfort and minimise unnecessary heat loss during ventilation. |
+| **PM10** | PMS5003 | Yes | No | Showed similar overall trends to PM2.5 and was retained for supplementary information. |
+| **Relative humidity** | SHT41 | Yes | No | Provides additional environmental information but showed limited relevance to ventilation decisions under the tested conditions. |
+| **PM1.0** | PMS5003 | No | No | Provided overlapping information with other particulate matter measurements. |
+| **NOx Index** | SGP41 | No | No | Remained at 1 throughout the recorded integrated tests, showing limited variation. |
 
 The final algorithm combines **PM2.5 concentration, VOC Index and temperature** to balance indoor air quality, thermal comfort and energy efficiency.
 
 ## 2. Experimental Results
 
-### 2.1 Perfume Spray Test
+### 2.1 Normal Indoor Conditions
 
-Perfume was sprayed into the surrounding air to investigate the responsiveness of the PMS5003 to airborne aerosols.
+Reference measurements were collected in my studio apartment under normal indoor conditions to establish a baseline for comparison with other experimental scenarios.
 
-![PM2.5 response to perfume spray](./figure-1-perfume.png)
+A total of 40 consecutive measurements were recorded at one-second intervals.
 
-*Figure 1. PM2.5 concentration following perfume spray exposure.*
+| Parameter | Minimum | Maximum | Mean |
+|---|---:|---:|---:|
+| PM2.5 (µg/m³) | 3 | 5 | 3.83 |
+| VOC Index | 101 | 104 | 102.08 |
+| Temperature (°C) | 26.4 | 26.5 | 26.40 |
 
-PM2.5 increased from **2 to 54 µg/m³**, reaching 27 times its initial concentration. This demonstrates the sensor's responsiveness to airborne aerosols and highlights the influence of liquid droplets on optical particulate matter measurements.
+The measurements remained relatively stable throughout the observation period, and no ventilation or temperature alerts were triggered.
+
+[View original Serial Monitor data](./normal_environment.png)
+
+### 2.2 Aerosol Spray Test
+
+A small amount of liquid spray was introduced into the surrounding air to investigate the responsiveness of the PMS5003 to airborne aerosols.
+
+![PM2.5 response to aerosol spray](./figure-1-perfume.png)
+
+*Figure 1. PM2.5 concentration during the aerosol spray test.*
+
+PM2.5 increased from **2 to 54 µg/m³**, reaching 27 times its initial concentration.
+
+The experiment demonstrated the sensor's responsiveness to airborne aerosols and highlighted the influence of liquid droplets on optical particulate matter measurements.
 
 The horizontal axis represents consecutive samples because timestamps were unavailable.
 
 [View original Serial Monitor data](./PMS5003_test.png)
 
-### 2.2 Air Quality After Cooking
+### 2.3 Air Quality After Cooking
 
 Cooking was conducted using an electric hob in my studio apartment, where the kitchen, living and sleeping areas share the same indoor environment.
 
@@ -44,20 +62,22 @@ Cooking was conducted using an electric hob in my studio apartment, where the ki
 
 *Figure 2. Changes in PM2.5 concentration and VOC Index after cooking.*
 
-| Measurement | Recorded value |
+| Measurement | Recorded Value |
 |---|---:|
-| PM2.5 before cooking | 2 µg/m³ |
+| Mean PM2.5 under normal conditions | 3.83 µg/m³ |
+| Mean PM2.5 after cooking | 1,019.38 µg/m³ |
 | Maximum recorded PM2.5 | 1,073 µg/m³ |
-| Maximum recorded increase | 1,071 µg/m³ |
-| Peak-to-baseline ratio | 536.5× |
+| Ratio of mean concentrations | Approximately 266.5× |
 
-Following cooking, PM2.5 peaked at 1,073 µg/m³ before decreasing to 1,007 µg/m³. During the same interval from the first peak to the final reading, the VOC Index continued to increase from 313 to 325.
+The mean PM2.5 concentration recorded after cooking was approximately **266.5 times** the mean concentration recorded under normal indoor conditions.
+
+During the post-cooking observation period, PM2.5 peaked at 1,073 µg/m³ before decreasing to 1,007 µg/m³. During the same interval from the first peak to the final reading, the VOC Index continued to increase from 313 to 325.
 
 This difference demonstrates the importance of monitoring both indicators when assessing air quality recovery.
 
-[Before cooking](./PMS5003_test.png) · [After cooking](./system_test_after_cooking.png)
+[Normal indoor conditions](./normal_environment.png) · [After cooking](./system_test_after_cooking.png)
 
-### 2.3 Vinegar Exposure Test
+### 2.4 Vinegar Exposure Test
 
 Household vinegar was used to investigate the response of the SGP41 to volatile compounds.
 
@@ -71,25 +91,44 @@ This experiment demonstrated the complementary behaviour of the two sensors. Mon
 
 [View original Serial Monitor data](./SGP41_data_with_vinegar.png)
 
-## 3. Additional Observations
+## 3. Comparison of Environmental Conditions
 
-The following tests provided further information about sensor stability and environmental conditions during everyday occupancy.
+The following table summarises the three primary environmental indicators across four indoor scenarios.
+
+| Environmental Condition | PM2.5 (µg/m³) | VOC Index | Temperature (°C) | Source |
+|---|---:|---:|---:|---|
+| **Normal indoor conditions** | 3–5 | 101–104 | 26.4–26.5 | [View data](./normal_environment.png) |
+| **Morning after overnight occupancy** | 13–17 | 203–204 | 21.8 | [View data](./system_test_morning_just_woke_up.png) |
+| **After cooking** | 978–1073 | 300–325 | 24.3–24.4 | [View data](./system_test_after_cooking.png) |
+| **Vinegar exposure** | 8–11 | 480–495 | 25.9 | [View data](./SGP41_data_with_vinegar.png) |
+
+*Table 1. Observed ranges of the three primary environmental indicators across different experimental scenarios.*
+
+Cooking produced the highest recorded particulate matter concentrations, while vinegar exposure produced the highest VOC Index.
+
+The morning measurements, collected after sleeping with the window closed, also showed an elevated VOC Index alongside comparatively low particulate matter concentrations.
+
+These observations support the combined use of PM2.5 and the VOC Index for ventilation decisions, with temperature providing additional information about thermal comfort.
+
+## 4. Additional Sensor Testing
+
+Individual sensor tests were conducted before system integration to examine communication and short-term measurement stability.
 
 | Test | Recorded Measurements | Source |
 |---|---|---|
-| Morning after overnight occupancy with the window closed | PM2.5 13–17 µg/m³, VOC Index 203–204, temperature 21.8 °C | [View data](./system_test_morning_just_woke_up.png) |
-| SGP41 initial test | VOC Index 97, NOx Index 7 | [View data](./SGP41_test_initial.png) |
-| SHT41 stability test | Temperature 22.87–22.97 °C, relative humidity 47.73–47.82% | [View data](./SHT_41_test.png) |
+| **SGP41 initial test** | VOC Index 97, NOx Index 7 | [View data](./SGP41_test_initial.png) |
+| **SHT41 stability test** | Temperature 22.87–22.97 °C, relative humidity 47.73–47.82% | [View data](./SHT_41_test.png) |
 
-The morning measurements showed an elevated VOC Index alongside comparatively low particulate matter concentrations, providing further support for the combined use of both air quality indicators.
-
-## 4. Limitations and Future Testing
+## 5. Limitations and Future Testing
 
 The experiments were conducted in a residential environment during prototype development. Several limitations should be considered when interpreting the results.
 
 - Sensor measurements were not independently calibrated against reference instruments.
 - Exceptionally high particulate matter readings should be interpreted cautiously.
+- Normal indoor and post-cooking measurements were collected during separate observation periods.
+- Mean concentrations were calculated using 40 normal indoor readings and 37 post-cooking readings. The concentration ratio was calculated before rounding.
 - The VOC Index is a dimensionless measurement relative to an adaptive environmental baseline.
 - Figures 2 and 3 represent selected measurement periods, with elapsed time starting from the first complete reading in each screenshot.
+- Some original screenshots were captured during earlier development stages and include diagnostic parameters excluded from the final software.
 
 Future testing could incorporate continuous data logging, repeated cooking experiments and controlled ventilation periods to quantify air recovery time, temperature reduction and potential energy savings.
