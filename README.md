@@ -102,17 +102,7 @@ The current thresholds are prototype design parameters informed by experimental 
 
 [View experimental data and analysis →](./data/)
 
-## 5. Repository Structure
-
-| Directory | Contents |
-|---|---|
-| [Circuit Testing](./circuit-testing/) | Component testing, wiring configurations and power supply verification |
-| [Modelling and Fabrication](./modeling/) | Enclosure design, component dimensions, STL files and laser cutting |
-| [System Integration and Assembly](./system-integration-and-assembly/) | Circuit schematic, physical assembly, Arduino code and installation instructions |
-| [Experimental Data](./data/) | Sensor measurements, experimental results and analysis |
-| [Images](./images/) | Product photographs and interface demonstrations |
-
-## 6. Getting Started
+## 5. Getting Started
 
 1. Review the [component connections and circuit tests](./circuit-testing/).
 2. Fabricate the enclosure using the [3D printing and laser cutting files](./modeling/).
