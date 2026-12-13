@@ -1,0 +1,77 @@
+# ==========================================
+# Kitchen AirBalance
+# ==========================================
+
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Arduino build files
+build/
+build-*/
+*.o
+*.a
+*.elf
+*.hex
+*.eep
+*.bin
+*.map
+*.d
+*.ino.cpp
+
+# Arduino local configuration and credentials
+arduino_secrets.h
+secrets.h
+credentials.h
+
+# IDE and editor configuration
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.log
+~$*
+
+# CAD and 3D modelling temporary files
+*.sldprt~
+*.sldasm~
+*.slddrw~
+*.swar
+*.dwl
+*.dwl2
+*.blend1
+*.blend2
+*.autosave
+
+# 3D printer generated machine instructions
+*.gcode
+*.bgcode
+*.gcode.3mf
+
+# Python and data analysis
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
