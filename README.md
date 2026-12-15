@@ -86,7 +86,15 @@ Once an air quality alert is acknowledged, the LED ring displays recovery progre
 
 Seven environmental parameters were evaluated during development. PM2.5, VOC Index and temperature were selected as the primary decision-making indicators based on experimental observations.
 
-During testing in my studio apartment, mean PM2.5 increased from **3.83 µg/m³ under normal conditions to 1,019.38 µg/m³ after cooking**.
+### 4.1 Cooking Experiment
+
+The following video demonstrates Kitchen AirBalance operating during a cooking experiment in my studio apartment, showing its real-time response to changes in indoor air quality.
+
+**[▶ Watch the cooking experiment video](./Kitchen_AirBalance_Cooking_Experiment.mp4)**
+
+### 4.2 Experimental Results
+
+Mean PM2.5 concentration was **3.83 µg/m³ under normal conditions and 1,019.38 µg/m³ after cooking**.
 
 <p align="center">
   <img src="./data/figure-2-cooking.png" width="600" alt="PM2.5 concentration and VOC Index after cooking">
