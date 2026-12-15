@@ -90,7 +90,7 @@ Seven environmental parameters were evaluated during development. PM2.5, VOC Ind
 
 The following video demonstrates Kitchen AirBalance operating during a cooking experiment in my studio apartment, showing its real-time response to changes in indoor air quality.
 
-**[▶ Watch the cooking experiment video](./Kitchen_AirBalance_Cooking_Experiment.mp4)**
+**[▶ Watch the Cooking Experiment Video](https://github.com/user-attachments/assets/759dc840-492b-4bb4-bd04-ee1c244290cd)**
 
 ### 4.2 Experimental Results
 
