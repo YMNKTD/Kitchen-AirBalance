@@ -84,8 +84,6 @@ Once an air quality alert is acknowledged, the LED ring displays recovery progre
 
 ## 4. Experimental Evaluation
 
-Seven environmental parameters were evaluated during development. PM2.5, VOC Index and temperature were selected as the primary decision-making indicators based on experimental observations.
-
 ### 4.1 Cooking Experiment
 
 The following video demonstrates Kitchen AirBalance operating during a cooking experiment in my studio apartment, showing its real-time response to changes in indoor air quality.
@@ -94,7 +92,7 @@ The following video demonstrates Kitchen AirBalance operating during a cooking e
 
 ### 4.2 Experimental Results
 
-Mean PM2.5 concentration was **3.83 µg/m³ under normal conditions and 1,019.38 µg/m³ after cooking**.
+During everyday use, PM2.5 readings generally ranged from **1 to 15 µg/m³**. After cooking on an electric hob, the mean PM2.5 reading was **1,019.38 µg/m³** across 37 consecutive samples.
 
 <p align="center">
   <img src="./data/figure-2-cooking.png" width="600" alt="PM2.5 concentration and VOC Index after cooking">
@@ -104,11 +102,17 @@ Mean PM2.5 concentration was **3.83 µg/m³ under normal conditions and 1,019.38
   <em>Changes in PM2.5 concentration and VOC Index after cooking.</em>
 </p>
 
-While PM2.5 decreased from 1,073 to 1,007 µg/m³, the VOC Index continued to rise from 313 to 325. This observation informed the decision to evaluate both indicators when determining air quality recovery.
+During vinegar exposure, the VOC Index increased from approximately **100 to 480–495**, while PM2.5 remained between **8 and 11 µg/m³**.
 
-The current thresholds are prototype design parameters informed by experimental observations. Further testing across different indoor environments is required to assess their wider applicability.
+The different responses observed across these experiments support the combined use of PM2.5 and the VOC Index for ventilation decisions.
 
-[View experimental data and analysis →](./data/)
+### 4.3 Power Consumption and Battery Life
+
+During normal monitoring, the sensors and OLED remained active with the LED ring off. Battery current measurements over five cycles produced a time-weighted mean current of approximately **226.24 mA**.
+
+With a **3.7 V, 1,200 mAh LiPo battery**, the estimated average power consumption was **0.84 W**, corresponding to a theoretical battery life of **5.30 hours** under normal monitoring conditions.
+
+[View experimental data and battery life calculations →](./data/)
 
 ## 5. Getting Started
 
