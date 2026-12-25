@@ -155,4 +155,4 @@ The LED colours were controlled manually during integration testing to verify ha
 
 The prototype demonstrated operation under both USB and LiPo battery power. The measured boost output of **5.10 V** supported the use of the onboard PMIC for standalone operation without additional voltage conversion hardware.
 
-Further current consumption and battery discharge measurements are required to establish operating time and power conversion efficiency.
+Battery current measurements and estimated operating time are available in [Sensor Testing and Experimental Data](../data/). Further testing is required to verify actual battery life and power conversion efficiency.
