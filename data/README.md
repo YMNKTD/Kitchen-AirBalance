@@ -169,4 +169,4 @@ The calculations use the nominal battery voltage and rated capacity. Measuring c
 - The VOC Index represents changes relative to an adaptive environmental baseline.
 - The ventilation thresholds are prototype design parameters and have not been validated as health-based exposure limits.
 - The multimeter display may have missed brief fluctuations in current consumption.
-- The estimated battery life excludes start-up and LED alerts and has not been verified through a full discharge test.
+- The estimated battery life excludes start-up and LED alerts.
